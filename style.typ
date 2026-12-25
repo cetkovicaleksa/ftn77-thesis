@@ -36,7 +36,7 @@
   text-fill: black,
 ) = context {
   set page(footer: none, header: none, fill: fill)
-  set page(margin: if margin == auto { 1.5cm * form-factor() } else { margin })
+  set page(margin: margin) if margin != auto
   set text(
     if body-size == auto { 12pt * form-factor() } else { body-size },
     font: body-font,

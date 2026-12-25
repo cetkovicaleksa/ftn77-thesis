@@ -141,7 +141,7 @@
 
   bibliography: none,
   paper: "a4",
-  margin: (x: 2cm, y: 2.5cm),
+  margin: auto,
   new-cover: false,
   duplex: false,
   copy-for: none,
@@ -155,6 +155,30 @@
     author: author.name,
     keywords: keywords + en.keywords,
   )
+
+  let margin = if margin != auto {
+    margin
+  } else if duplex {
+    if paper == "a4" {
+      (
+        y: 2.5cm,
+        inside: 2cm,
+        outside: 1.5cm,
+      )
+    } else {
+      (
+        y: 2.5cm / 297mm * 100%,
+        inside: 2cm / 210mm * 100%,
+        outside: 1.5cm / 210mm * 100%,
+      )
+    }
+  } else {
+    if paper == "a4" {
+      2cm
+    } else {
+      2cm / 210mm * 100%
+    }
+  }
 
   set page(
     margin: margin,
