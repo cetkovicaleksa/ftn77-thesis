@@ -2,6 +2,8 @@
 
 /// IEEE csl for bibliography style
 #let ieee = path("assets/csl/ieee.xml")
+/// IEEE csl for citation style (shorter et. al. pretty much)
+#let ieee-cite = path("assets/csl/ieee-cite.xml")
 /// GitHub Light tmTheme for code blocks
 #let gh-light = path("assets/theme/GitHub Light.tmTheme")
 
@@ -148,6 +150,8 @@
 
     bib
   }
+  set bibliography(style: ieee)
+  set cite(style: ieee-cite)
 
   show outline: it => if query(it.target).filter(it => it.outlined).len() > 0 { it } // hide outline if no entries
   show outline: set heading(outlined: true)

@@ -125,7 +125,7 @@
   </macro>
   <macro name="author">
     <names variable="author">
-      <name and="text" et-al-min="3" et-al-use-first="1" initialize-with=". "/>
+      <name and="text" et-al-min="7" et-al-use-first="1" initialize-with=". "/>
       <label form="short" prefix=", " text-case="capitalize-first"/>
       <et-al font-style="italic"/>
       <substitute>
@@ -537,13 +537,13 @@
         <term name="in">у</term>
         <term name="and others">и остали</term>
         <term name="retrieved">преузето</term>
-        <term name="et-al">et. al</term>
+        <term name="presented at">представљено на</term>
 
         <!-- PUNCTUATION -->
         <term name="open-quote">„</term>
-        <term name="close-quote">“</term>
-        <term name="open-inner-quote">‚</term>
-        <term name="close-inner-quote">‘</term>
+        <term name="close-quote">”</term>
+        <term name="open-inner-quote">’</term>
+        <term name="close-inner-quote">’</term>
         <term name="page-range-delimiter">–</term>
         <term name="colon">:</term>
         <term name="comma">,</term>
