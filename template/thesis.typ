@@ -1,10 +1,9 @@
-#import "@preview/ftn77-thesis:0.2.0": appendices, bibliography, ftn-logo-new, thesis
+#import "@preview/ftn77-thesis:0.2.1": appendices, ftn-logo-new, thesis
 
-#import "metadata.typ": meta
 #import "style.typ" as style
 
 #show: thesis.with(
-  ..meta,
+  ..yaml("thesis.yml"),
   paper: "a4",
   // margin: 2cm,
   dedication: lorem(20),
