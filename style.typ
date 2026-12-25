@@ -116,6 +116,20 @@
 
   // show smallcaps: set text(script: "Latn")
 
+  set smartquote(
+    quotes: (
+      double: "„”",
+      single: "’’",
+    ),
+  )
+
+  show smartquote.where(alternative: true): set smartquote(
+    quotes: (
+      double: "„“",
+      single: "‘’",
+    ),
+  )
+
   body
 }
 
