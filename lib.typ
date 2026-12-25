@@ -188,6 +188,7 @@
   }
 
   set page(numbering: "i")
+  set page(footer: none)
 
   if new-cover {
     cover-new
@@ -275,7 +276,7 @@
   metadata("page-count-reset")
   counter(page).update(1)
 
-  set page(numbering: "1")
+  set page(numbering: "1", footer: context align(page.number-align)[#counter(page).display()])
 
   {
     show: style.base.with(
