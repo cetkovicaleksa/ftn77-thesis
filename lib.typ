@@ -231,7 +231,8 @@
       old-style-numbers: old-style-numbers,
       url-footnotes: url-footnotes,
     )
-    show heading.where(level: 1): h1 => pagebreak() + h1
+
+    pagebreak()
 
     if abstract-page in ("sr", "both") [
       #if type(abstract) in (str, bytes) [= Извод]
@@ -242,6 +243,8 @@
       #if type(en.abstract) in (str, bytes) [= Abstract]
       #en.abstract
     ]
+
+    show heading.where(level: 1): h1 => pagebreak() + h1
 
     if type(dedication) in (str, bytes) {
       show heading: hide
