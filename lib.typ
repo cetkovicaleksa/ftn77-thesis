@@ -275,6 +275,7 @@
   pagebreak()
   metadata("page-count-reset")
   counter(page).update(1)
+  counter(footnote).update(0)
 
   set page(numbering: "1", footer: context align(page.number-align)[#counter(page).display()])
 
