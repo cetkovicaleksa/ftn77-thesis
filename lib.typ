@@ -251,6 +251,7 @@
       show heading: align.with(center + horizon)
       set par(justify: false)
       show par: place.with(center + horizon)
+      set text(style: "italic", features: ("swsh",), discretionary-ligatures: true)
 
       [= Посвета]
 
