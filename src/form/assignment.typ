@@ -32,7 +32,7 @@
 
   #v(0.3fr)
 
-  #align(right)[#text(style: "italic")[(Податке уноси предменти професор #sym.hyph ментор)]]
+  #align(right)[#text(style: "italic")[(Податке уноси предменти наставник #sym.hyph ментор)]]
   #block(stroke: _medium, above: 0.67em)[
     #table(
       columns: 2,
@@ -59,10 +59,10 @@
       [Ментор:], mentor.name,
       table.cell(
         colspan: 2,
-        inset: (left: 0.69em, right: 0.01pt),
+        inset: (x: 0.67em),
         stroke: (left: _medium, right: _medium, bottom: _medium),
         fill: gray,
-      )[#text(size: 0.9em)[
+      )[#text(size: 0.9em, hyphenate: false)[
         НА ОСНОВУ ПОДНЕТЕ ПРИЈАВЕ, ПРИЛОЖЕНЕ ДОКУМЕНТАЦИЈЕ И ОДРЕДБИ СТАТУТА ФАКУЛТЕТА \
         ИЗДАЈЕ СЕ ЗАДАТАК ЗА ЗАВРШНИ РАД, СА СЛЕДЕЋИМ ЕЛЕМЕНТИМА:
         - проблем -- тема рада;
