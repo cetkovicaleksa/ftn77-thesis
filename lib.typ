@@ -372,8 +372,8 @@
     author: en.author,
     mentor: en.mentor,
     title: en.title,
-    text-lang: text-lang,
-    abstract-lang: abstract-lang,
+    text-lang: en.text-lang,
+    abstract-lang: en.abstract-lang,
     publication: (
       year: publication.year,
       ..en.publication,
