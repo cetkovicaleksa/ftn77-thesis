@@ -1,9 +1,10 @@
 # FTN77 Thesis Template
 
-[![Open in Typst Web App](https://img.shields.io/badge/Open%20in-Typst%20Web%20App-239DAD?logo=typst)](https://typst.app/app?template=ftn77-thesis&version=0.2.0)
+[![Open in Typst Web App](https://img.shields.io/badge/Open%20in-Typst%20Web%20App-239DAD?logo=typst)](https://typst.app/app?template=ftn77-thesis&version=0.2.1)
 [![Repository](https://img.shields.io/badge/Repository-GitHub-181717?logo=github)](https://github.com/cetkovicaleksa/ftn77-thesis)
 [![GPL-3.0-or-later](https://img.shields.io/github/license/cetkovicaleksa/ftn77-thesis)](https://github.com/cetkovicaleksa/ftn77-thesis/blob/main/LICENSE)
 [![Releases](https://img.shields.io/github/v/release/cetkovicaleksa/ftn77-thesis?label=Releases)](https://github.com/cetkovicaleksa/ftn77-thesis/releases)
+
 
 A Typst template for writing Bachelor's/Master's theses at the Faculty of technical sciences, University of Novi Sad.
 
@@ -49,7 +50,7 @@ Some features of the template:
 - uni forms (`assignment`, `kwd` and `conflict`)
     - These forms were custom written in Typst to match offical docx forms
     - By default auto scale to fit page, but custom style can set explicit sizing if needed
-    - Filled from arguments passed to `thesis` function (its signature is not the cleanest so check out [metadata.typ](./template/metadata.typ))
+    - Filled from arguments passed to `thesis` function (its signature is not the cleanest so check out [thesis.yml](./template/thesis.yml))
     - Included an AcroForm pdf with all forms so the professor can fill the metadata easily ([forms.pdf](./template/forms.pdf))
 - automatic counts for the physical description in the kwd form (just ensure custom figure kinds are set if used)
 - automatic page breaks for major sections (headings 1), with alignment to right page when `duplex` is used
@@ -75,7 +76,7 @@ Some features of the template:
 A minimal example of how to use the template is show below:
 
 ```typ
-#import "@preview/ftn77-thesis:0.2.0": appendices, thesis
+#import "@preview/ftn77-thesis:0.2.1": appendices, thesis
 
 #show: thesis // use .with() to specify args with metadata
 
@@ -90,7 +91,7 @@ Reccommended way to get started is to use the provided [starter files](./templat
 
 ### Typst Web App
 
-Create a new project in the web app by clicking [here](https://typst.app/app?template=ftn77-thesis&version=0.2.0).
+Create a new project in the web app by clicking [here](https://typst.app/app?template=ftn77-thesis&version=0.2.1).
 
 ### Locally
 
@@ -99,7 +100,7 @@ Create a new project in the web app by clicking [here](https://typst.app/app?tem
 Use Typst CLI to start a new project with the following command:
 
 ```bash
-typst init @preview/ftn77-thesis:0.2.0
+typst init @preview/ftn77-thesis:0.2.1
 ```
 
 ## Help & Feedback
@@ -119,6 +120,6 @@ This template is licensed under the **GPL 3.0 or later** license, see [LICENSE](
 - **GitHub Light theme** — licensed under the [CC BY-SA 3.0](
   http://creativecommons.org/licenses/by-sa/3.0/
   ) license.
-- **IEEE Reference Guide (ieee.xml)** — modified, licensed under the [CC BY-SA 3.0](
+- **IEEE Reference Guide (ieee.xml / ieee-cite.xml)** — modified, licensed under the [CC BY-SA 3.0](
   http://creativecommons.org/licenses/by-sa/3.0/
   ) license.
